@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Salem Zied — Embedded Systems, Robotics &amp; Edge AI</title>
+  <desc id="desc">A dark technology banner with circuit traces, a microcontroller motif and engineering portfolio identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#101b31"/>
+      <stop offset="1" stop-color="#081526"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36d6c2"/>
+      <stop offset="0.5" stop-color="#49a8ff"/>
+      <stop offset="1" stop-color="#9b8cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="47%" r="55%">
+      <stop offset="0" stop-color="#1d70a8" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#1d70a8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8bb8e8" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+  <path d="M0 300H1200" stroke="#8cb7e5" stroke-opacity=".13"/>
+  <path d="M70 0V360M1130 0V360" stroke="#8cb7e5" stroke-opacity=".10" stroke-dasharray="3 8"/>
+
+  <!-- Left identity block -->
+  <g transform="translate(82 82)">
+    <rect x="0" y="0" width="7" height="184" rx="3.5" fill="url(#accent)"/>
+    <text x="34" y="28" fill="#73e2d4" font-family="monospace" font-size="15" letter-spacing="4">EMBEDDED ENGINEERING PORTFOLIO</text>
+    <text x="32" y="102" fill="#f3f7ff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="1">SALEM ZIED</text>
+    <text x="35" y="143" fill="#b7c8df" font-family="Arial, Helvetica, sans-serif" font-size="23">Embedded Systems  /  Robotics  /  Edge AI</text>
+    <path d="M35 171H510" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <text x="35" y="203" fill="#7f95b2" font-family="monospace" font-size="14" letter-spacing="2">SENSORS  →  FIRMWARE  →  INTELLIGENCE</text>
+  </g>
+
+  <!-- Microcontroller / connected-system illustration -->
+  <g transform="translate(818 61)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="170" cy="119" r="112" fill="#1b3c5d" opacity=".24" filter="url(#soft)"/>
+    <circle cx="170" cy="119" r="100" fill="none" stroke="#51b5d8" stroke-opacity=".35" stroke-dasharray="2 8"/>
+    <circle cx="170" cy="119" r="77" fill="none" stroke="#64d8cd" stroke-opacity=".32"/>
+    <rect x="112" y="61" width="116" height="116" rx="15" fill="#0b1b2c" stroke="url(#accent)" stroke-width="3"/>
+    <rect x="130" y="79" width="80" height="80" rx="8" fill="#102a42" stroke="#7dcce5" stroke-opacity=".65"/>
+    <path d="M148 111h44M148 123h44M148 135h29" stroke="#55dbc8" stroke-width="4"/>
+    <text x="170" y="200" fill="#b9cde1" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="2">EDGE NODE</text>
+
+    <!-- Pin traces -->
+    <g fill="none" stroke="url(#accent)" stroke-width="2.4">
+      <path d="M112 82H73V49H40"/><path d="M112 111H58V111H24"/><path d="M112 143H78V188H42"/>
+      <path d="M228 82H264V45H307"/><path d="M228 111H286V111H326"/><path d="M228 143H270V191H310"/>
+      <path d="M145 61V27H127V12"/><path d="M195 61V25H213V12"/>
+      <path d="M145 177V211H127V229"/><path d="M195 177V211H213V229"/>
+    </g>
+    <g fill="#5fe0d0">
+      <circle cx="40" cy="49" r="4"/><circle cx="24" cy="111" r="4"/><circle cx="42" cy="188" r="4"/>
+      <circle cx="307" cy="45" r="4"/><circle cx="326" cy="111" r="4"/><circle cx="310" cy="191" r="4"/>
+      <circle cx="127" cy="12" r="4"/><circle cx="213" cy="12" r="4"/><circle cx="127" cy="229" r="4"/><circle cx="213" cy="229" r="4"/>
+    </g>
+    <g font-family="monospace" font-size="11" fill="#8ca9c8">
+      <text x="20" y="35">GPIO</text><text x="5" y="98">UART</text><text x="17" y="207">PWM</text>
+      <text x="286" y="30">AI</text><text x="300" y="98">MQTT</text><text x="286" y="211">VISION</text>
+    </g>
+  </g>
+
+  <text x="82" y="333" fill="#718aa8" font-family="monospace" font-size="12" letter-spacing="2">TUNISIA  ·  COMPUTER ENGINEERING  ·  PFE 2027</text>
+  <text x="1115" y="333" fill="#718aa8" font-family="monospace" font-size="12" text-anchor="end">BUILD / TEST / DEPLOY</text>
+</svg>
